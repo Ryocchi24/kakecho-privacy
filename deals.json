@@ -1,12 +1,31 @@
 {
   "deals": [
     {
+      "id": "rakuten-furusato-2026",
+      "shop": "rakuten",
+      "title": "楽天ふるさと納税",
+      "detail": "今年の分は12月31日まで。返礼品で食費を浮かせる",
+      "url": "https://event.rakuten.co.jp/furusato/",
+      "categories": [
+        "food",
+        "eatingOut",
+        "daily",
+        "hobby",
+        "other"
+      ],
+      "from": "2026-12-01",
+      "until": "2026-12-31"
+    },
+    {
       "id": "amazon-coupon",
       "shop": "amazon",
       "title": "Amazonのクーポン",
       "detail": "食品・日用品のクーポンを、まとめて見られます",
       "url": "https://www.amazon.co.jp/coupons",
-      "categories": ["food", "daily"]
+      "categories": [
+        "food",
+        "daily"
+      ]
     },
     {
       "id": "rakuten-coupon",
@@ -14,7 +33,11 @@
       "title": "楽天市場のクーポン",
       "detail": "いま使えるクーポンの一覧",
       "url": "https://coupon.rakuten.co.jp/",
-      "categories": ["daily", "hobby", "other"]
+      "categories": [
+        "daily",
+        "hobby",
+        "other"
+      ]
     },
     {
       "id": "amazon-subscribe",
@@ -22,7 +45,10 @@
       "title": "Amazon 定期おトク便",
       "detail": "毎月買う日用品を、割り引きで定期的に",
       "url": "https://www.amazon.co.jp/s?k=%E5%AE%9A%E6%9C%9F%E3%81%8A%E3%83%88%E3%82%AF%E4%BE%BF",
-      "categories": ["daily", "food"]
+      "categories": [
+        "daily",
+        "food"
+      ]
     }
   ]
 }
